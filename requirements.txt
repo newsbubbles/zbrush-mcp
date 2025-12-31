@@ -1,0 +1,17 @@
+# ZBrush MCP Server Dependencies
+
+# Core
+pydantic>=2.0.0
+httpx>=0.24.0
+
+# MCP Server
+mcp>=1.0.0
+fastmcp>=0.1.0
+
+# Agent (for testing)
+pydantic-ai>=0.1.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# Optional: Logging
+logfire>=0.1.0
